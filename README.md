@@ -136,5 +136,3 @@ Push the folder to GitHub, then deploy on [Streamlit Community Cloud](https://sh
 ## Data source
 Ticket sales and redemption counts every 15 minutes for Toronto Island Park ferries, supplied with the Unified Mentor project brief (City of Toronto Parks, Forestry & Recreation context). Check the original publisher's licence and terms before redistributing the data.
 
-## License
-Add a licence of your choice (for example MIT) before publishing.
